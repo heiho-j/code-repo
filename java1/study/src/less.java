@@ -46,3 +46,27 @@ class work1{
         in.close();
     }
 }
+
+//----------------
+int arr[]=new int[10];
+
+if (int i=0;i<3;i++)
+        {
+            for(int j=0;j<3;j++)
+        {
+            System.out.print(arr[i][j]+" ");
+        }
+            System.out.println();
+        }
+yh[][]=new int[n][];
+for (int i=0;i<n;i++){
+    yh[i]=new int[i+1];
+    yh[i][0]=1;
+    yh[i][i]=1;
+    if)(i>2){
+        for(int j=1;j<i;j++){
+            yh[i][j]=yh[i-1][j-1]+yh[i-1][j];
+
+        }
+    }
+}

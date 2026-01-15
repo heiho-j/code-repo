@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(gdb) 启动",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}\\test.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            // 关键修改：使用实际路径（而非过时的bin路径） //
+            "miDebuggerPath": "D:/Applications/Scoop/shims/gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "启用美化打印",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                },
+                {
+                    "description": "Intel风格反汇编",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": true
+                }
+            ],
+            // 必须添加编译任务挂钩 //
+            "preLaunchTask": "C/C++: g++.exe 生成活动文件"  
+        }
+    ]
+}
